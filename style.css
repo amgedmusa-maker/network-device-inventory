@@ -1,0 +1,249 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+header{
+    background-color: #2563eb;
+    padding: 25px;
+    text-align: center;
+}
+
+main{
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 32px;
+}
+#statistics h2{
+    color: #1e3a5f;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.stat-card{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex-grow: 1;
+}
+.stats-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.stat-card h3{
+    color: #1e3a5f;
+    margin-bottom: 10px;
+}
+.stat-card p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+#deviceForm {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#deviceForm input,
+#deviceForm select,
+#deviceForm textarea{
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+#deviceForm label{
+ display: block;
+ font-weight: bold;
+ margin-bottom: 8px; 
+}
+
+#deviceForm > div {
+    margin-bottom: 20px;
+}
+
+#deviceForm button {
+    padding: 10px 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#deviceForm button:hover{
+    background-color: #1e40af;
+}
+
+#deviceForm button#cancelEdit {
+    background-color: #6b7280;
+}
+
+#deviceForm button#cancelEdit:hover {
+    background-color: #4b5563;
+}
+#formMessage{
+    color: green;
+    font-weight: bold;
+}
+
+table{
+    background-color: white;
+    width: 100%;
+    border-collapse: collapse;
+}
+ table th {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    text-align: left;
+ }
+
+ table tbody td{
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+ }
+
+ table tbody tr:hover{
+    background-color: #f1f5f9;
+ }
+
+ #devicesTableBody button{
+    padding: 6px 10px;
+    border: none;
+    margin: 3px;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap;
+ }
+ 
+ #devicesTableBody .edit-btn{
+    background-color: #1e40af;
+    color: white;
+ }
+
+ #devicesTableBody .delete-btn{
+    background-color: #991b1b;
+    color: white;
+ }
+ #devicesTableBody .status-btn{
+    background-color: #4b5563;
+    color: white;
+ }
+
+ #devicesTableBody .edit-btn:hover{
+    background-color: #1d4ed8;
+ }
+ #devicesTableBody .delete-btn:hover{
+    background-color: #7f1d1d;
+ }
+ #devicesTableBody .status-btn:hover{
+    background-color: #374151;
+ }
+
+
+
+ #SearchFilter > div{
+    margin-bottom: 15px;    
+ }
+
+ #SearchFilter label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+ }
+
+ #SearchFilter h2{
+    color: #1e3a5f;
+    font-size: 24px;
+    margin-bottom: 20px;
+ }
+
+#SearchFilter input,
+#SearchFilter select,
+#SearchFilter textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #cccccc;
+}
+
+#SearchFilter{
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#devicesSection{
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#devicesSection h2{
+    color: #1e3a5f;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+
+#emptyState{
+    color: #6b7280;
+    font-style: italic;
+    padding: 20px;
+    text-align: center;
+}
+
+section{
+    margin-bottom: 20px;
+}
+
+.table-container{
+    overflow-x:auto;
+}
+
+@media (max-width: 600px){
+ main {padding: 10px; }
+ section {
+    margin-bottom: 12px;
+ }
+ header{
+    padding: 15px;
+ }
+ h1{
+    font-size: 24px;
+ }
+ #deviceForm input,
+#deviceForm select,
+#deviceForm textarea {
+    font-size: 16px;
+}
+#deviceForm button {
+    padding: 10px 12px;
+}
+#devicesTableBody button {
+    padding: 5px 7px;
+    font-size: 12px;
+    margin: 2px;
+}
+}

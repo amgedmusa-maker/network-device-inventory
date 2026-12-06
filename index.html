@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Device Inventory</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="inventory.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Network Device Inventory</h1>
+    </header>
+
+    <main>
+        <section id="statistics">
+            <h2>Statistics</h2>
+            <div class="stats-container">
+            <div class="stat-card">
+            <h3>Active Devices</h3>
+            <p id="activeCount"></p>
+            </div>
+            <div class="stat-card">
+            <h3>Devices Under Maintenance</h3>
+            <p id="maintenanceCount"></p>
+            </div>
+            <div class="stat-card">
+            <h3>Offline Devices</h3>
+            <p id="offlineCount"></p>
+            </div>
+            </div>
+        </section>
+
+
+
+        <!-- Device Form Section -->
+        <section>
+            <h2>Device Form</h2>
+        <form id="deviceForm">
+            <div>
+                <label for="deviceName">Device Name</label>
+                <input 
+                    type="text"
+                    name="deviceName"
+                    id="deviceName"
+                    minlength="3"
+                    maxlength="30"
+                    placeholder="Enter device name"
+                    required>
+            </div>
+            <div>
+                <label for="deviceType">Device Type</label>
+                    <select name="deviceType" id="deviceType" required>
+                        <option value="" disabled selected>Select Device Type</option>
+                        <option value="router">Router</option>
+                        <option value="switch">Switch</option>
+                        <option value="access-point">Access Point</option>
+                        <option value="firewall">Firewall</option>
+                        <option value="server">Server</option>
+                        <option value="other">Other</option>
+
+                    </select>
+            </div>
+            <div>
+                <label for="ipAddress">IP Address</label>
+                <input 
+                    type="text"
+                    pattern="^(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[0-9]{1,2})\.(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[0-9]{1,2})\.(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[0-9]{1,2})\.(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[0-9]{1,2})$"
+                    name="ipAddress"
+                    id="ipAddress"
+                    placeholder="Enter IP Address"
+                    required>
+            </div>
+            <div>
+                <label for="deviceLocation">Location</label>
+                <input 
+                    type="text"
+                    name="deviceLocation"
+                    id="deviceLocation"
+                    placeholder="Enter device location"
+                    required>
+            </div>
+            <div>
+                <label for="deviceStatus">Status</label>
+                    <select name="deviceStatus" id="deviceStatus" required>
+                        <option value="" disabled selected>Select Device Status</option>
+                        <option value="active">Active</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="offline">Offline</option>
+                    </select>
+            </div>
+            <div>
+                <label for="deviceNote">Notes</label>
+                    <textarea
+                        name="deviceNote" 
+                        id="deviceNote" 
+                        rows="4"
+                        placeholder="Enter device notes"></textarea>
+            </div>
+            
+                <p id="formMessage" aria-live="polite"></p>
+            
+            <div>
+                <button type="submit">Add Device</button>
+                <button type="button" id="cancelEdit">Cancel Edit</button>
+            </div>
+        </form>    
+        </section>
+
+        <!-- Search and Filter Section -->
+        <section id="SearchFilter">
+            <h2>Search and Filter</h2>
+            <div>
+                <label for="searchDevices">Search Devices</label>
+
+                    <input
+                     type="search"
+                     id="searchDevices"
+                     name="searchDevices"
+                     placeholder="Search by device name or IP address">
+            </div>
+            <div>
+                <label for="filterByType">Filter By Type</label>
+                    <select name="filterByType" id="filterByType">
+                        <option value="all" selected>All Types</option>
+                        <option value="router">Router</option>
+                        <option value="switch">Switch</option>
+                        <option value="access-point">Access point</option>
+                        <option value="firewall">Firewall</option>
+                        <option value="server">Server</option>
+                        <option value="other">Other</option>
+                    </select>
+            </div>
+            <div>
+                <label for="filterByStatus">Filter By Status</label>
+                    <select name="filterByStatus" id="filterByStatus">
+                        <option value="all" selected>All Statuses</option>
+                        <option value="active">Active</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="offline">Offline</option>
+                    </select>
+            </div>
+
+        </section>
+
+        <!-- Devices Table Section -->
+        <section id="devicesSection">
+            <h2>Network Devices</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Device Name</th>
+                        <th>Type</th>
+                        <th>IP Address</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th>Notes</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="devicesTableBody">
+                    <!-- Device rows will be added here by JavaScript -->
+                </tbody>
+
+            </table>
+        </div>
+            <p id="emptyState">No devices found.</p>
+        </section>
+                <!-- Statistics Section -->
+
+    </main>
+
+</body>
+</html>
