@@ -72,6 +72,7 @@
                     name="ipAddress"
                     id="ipAddress"
                     placeholder="Enter IP Address"
+                    inputmode="decimal"
                     required>
             </div>
             <div>
@@ -153,13 +154,13 @@
             <table>
                 <thead>
                     <tr>
-                        <th>Device Name</th>
-                        <th>Type</th>
-                        <th>IP Address</th>
-                        <th>Location</th>
-                        <th>Status</th>
-                        <th>Notes</th>
-                        <th>Actions</th>
+                        <th scope="col">Device Name</th>
+                        <th scope="colgroup">Type</th>
+                        <th scope="col">IP Address</th>
+                        <th scope="col">Location</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Notes</th>
+                        <th scope="col">Actions</th>
                     </tr>
                 </thead>
 
@@ -171,7 +172,6 @@
         </div>
             <p id="emptyState">No devices found.</p>
         </section>
-                <!-- Statistics Section -->
 
     </main>
 

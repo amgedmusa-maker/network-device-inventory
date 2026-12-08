@@ -118,40 +118,6 @@ deviceForm.addEventListener("submit", function(event){
     else {updateDevice();}
 })
 
-            //    valididations
-
-// deviceType.addEventListener("invalid", function(){
-//     deviceType.setCustomValidity("Device type required");
-// });
-// deviceType.addEventListener("change", function(){
-//     deviceType.setCustomValidity("");
-// });
-
-// deviceName.addEventListener("invalid", function(){
-//     deviceName.setCustomValidity("Device name required");
-// });
-// deviceName.addEventListener("input", function(){
-//     deviceName.setCustomValidity("");
-// });
-
-
-// ipAddress.addEventListener("invalid", function() {
-//     ipAddress.setCustomValidity("Please enter a valid IP address");
-// });
-
-// ipAddress.addEventListener("input", function(){
-//     ipAddress.setCustomValidity("");
-// });
-
-// deviceLocation.addEventListener("invalid", function() {
-//     deviceLocation.setCustomValidity("Device location required");
-// });
-
-// deviceLocation.addEventListener("input", function() {
-//     deviceLocation.setCustomValidity("");
-// });
-
-
 function updateDevice(){
 if (!validateDeviceForm()){
     return
