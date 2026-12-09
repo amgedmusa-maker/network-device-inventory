@@ -13,9 +13,9 @@ All properties dtored as string
 
 ## Application state
 * The application uses variable to manage device data & interact with HTML elements
- DOM references:
- 
- The application uses document.querySelector to access HTML elements, including
+  
+  DOM references:
+  The application uses document.querySelector to access HTML elements, including
    deevice form & input field
    formMessage & edit control
    search and filter control
@@ -80,7 +80,6 @@ The statistics are updated using updateStatistics().
 The selected device is removed while all other devices remain in the array.
 
 ## Search and filters
-## Search and filters
 
 The application provides search and filtering features using the `handleDeviceSearch()` function.
 
@@ -102,34 +101,31 @@ A device is displayed only when it matches all selected conditions.
 The physical location (`location`) is not included in the search.
 
 ## Local Storage
-## Local Storage
 
 The application uses the browser's Local Storage to save network device data and preserve it after page refresh.
 
-- **Local Storage key:** `networkDevices`
-- **Saving function:** `saveDevices()`
-- **Loading function:** `loadDevices()`
+- Local Storage key:** `networkDevices`
+- Saving function:** `saveDevices()`
+- Loading function:** `loadDevices()`
 
 ### Saving data
-The `saveDevices()` function uses `JSON.stringify()` to convert the devices array into a JSON string before storing it using `localStorage.setItem()`.
+The saveDevices() function uses `JSON.stringify()` to convert the devices array into a JSON string before storing it using localStorage.setItem().
 
 ### Loading data
-The `loadDevices()` function uses `localStorage.getItem()` to retrieve the saved data and `JSON.parse()` to convert the JSON string back into a JavaScript array.
+The loadDevices() function uses localStorage.getItem() to retrieve the saved data and JSON.parse() to convert the JSON string back into a JavaScript array.
 If no saved data exists, the function returns an empty array.
 ## Validation
-## Validation
 
-The `validateDeviceForm()` function checks the device information before adding or updating a device.
+The validateDeviceForm() function checks the device information before adding or updating a device.
 
 The validation rules include:
 
-1. **Device Name:** Cannot be empty or contain only whitespace.
-2. **Device Location:** Cannot be empty or contain only whitespace.
-3. **IP Address:** Must pass the HTML input validity check using `checkValidity()`.
-4. **Duplicate IP Address:** Each device must have a unique IP address. An existing IP address is allowed when updating the same device.
+1. Device Name:** Cannot be empty or contain only whitespace.
+2. Device Location:** Cannot be empty or contain only whitespace.
+3. IP Address:** Must pass the HTML input validity check using checkValidity().
+4. Duplicate IP Address:** Each device must have a unique IP address. An existing IP address is allowed when updating the same device.
 
 If validation fails, the application displays an appropriate error message and stops the operation.
-## Test cases
 ## Test cases
 
 The following tests were performed to verify the application functionality.
